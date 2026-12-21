@@ -1,8 +1,10 @@
-# Hi, I'm Ifeoluwa 👋
+<h1 align="center">Hi, I'm Ifeoluwa 👋</h1>
 
-### Software Engineer
+<h3 align="center">Software Engineer</h3>
 
-I enjoy building things for the web and mobile, from thoughtful user interfaces to the backend systems that power them. I'm particularly interested in creating applications that are accessible, reliable and solve real problems.
+<p align="center">
+  I enjoy building things for the web and mobile, from thoughtful user interfaces to the backend systems that power them. I'm particularly interested in creating applications that are accessible, reliable and solve real problems.
+</p>
 
 - 🎓 First Class B.Sc. Computer Science graduate from Lagos State University.
 - ☁️ Experienced in frontend development, backend engineering and AWS cloud infrastructure.
